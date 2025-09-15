@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Calculate Cost - Royal Hotel</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Calculate Accommodation Cost</h1>
+    <a class="back-link" href="index.html">⬅ Back to Home</a>
+  </header>
+
+  <form action="calculate.php" method="POST" class="form-container">
+    <label>Select Room Type:</label>
+    <select name="room_type" required>
+      <option value="Single">Single - Rs. 5000</option>
+      <option value="Double">Double - Rs. 8000</option>
+      <option value="Suite">Suite - Rs. 15000</option>
+    </select>
+
+    <label>Number of Nights:</label>
+    <input type="number" name="nights" min="1" required>
+
+    <button type="submit">Calculate</button>
+  </form>
+</body>
+</html>
